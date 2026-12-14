@@ -29,7 +29,7 @@
     "@treksistem/storage": "workspace:*",
     "arctic": "^1.0.0",
     "drizzle-orm": "^0.44.2",
-    "hono": "^4.4.7",
+    "hono": "^4.13.16",
     "jsonwebtoken": "^9.0.2",
     "nanoid": "^5.0.0",
     "zod": "^3.23.8"

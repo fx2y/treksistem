@@ -34,7 +34,7 @@
   "dependencies": {
     "better-sqlite3": "^11.10.0",
     "drizzle-orm": "^0.44.2",
-    "hono": "^4.7.11",
+    "hono": "^4.13.16",
     "nanoid": "^5.1.5",
     "wait-on": "^8.0.3"
   }
