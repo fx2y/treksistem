@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@treksistem/api": "workspace:*",
-    "hono": "^4.4.7"
+    "hono": "^4.13.16"
   },
   "devDependencies": {
     "typescript": "^5.0.0",
